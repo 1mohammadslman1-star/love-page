@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رسائلي لك ❤️</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #ffe6eb;
+  padding: 20px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #ff5c8a;
+  color: white;
+}
+
+#message {
+  margin-top: 20px;
+  font-size: 20px;
+  color: #333;
+}
+</style>
+</head>
+
+<body>
+
+<h2>إلى حبيبتي ❤️</h2>
+<p>اختاري يومك</p>
+
+<button onclick="showMessage('sat')">السبت</button>
+<button onclick="showMessage('sun')">الأحد</button>
+<button onclick="showMessage('mon')">الاثنين</button>
+<button onclick="showMessage('tue')">الثلاثاء</button>
+<button onclick="showMessage('wed')">الأربعاء</button>
+<button onclick="showMessage('thu')">الخميس</button>
+<button onclick="showMessage('fri')">الجمعة</button>
+
+<div id="message"></div>
+
+<script>
+function showMessage(day) {
+  const messages = {
+    sat: "السبت: أحبك لأنك بدايتي الجميلة 💕",
+    sun: "الأحد: وجودك يطمئن قلبي 🌸",
+    mon: "الاثنين: أحب ضحكتك أكثر مما تتخيل 😊",
+    tue: "الثلاثاء: أنتِ أماني ودعائي 🤍",
+    wed: "الأربعاء: معك الحياة أهدأ 🌷",
+    thu: "الخميس: أحبك اليوم أكثر من أمس 💖",
+    fri: "الجمعة: أنتِ نعمتي الكبرى 🌹"
+  };
+
+  document.getElementById("message").innerText = messages[day];
+}
+</script>
+
+</body>
+</html>
